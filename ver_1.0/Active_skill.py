@@ -1,4 +1,4 @@
-#主動技能: 對己(1)/敵(2), 單體(1), 群體(2), 傷害/治療倍率, CD
+# A_skill: To ally(1)/enemy(2), target single(1)/all(2), multiplier, CD
 
 A_skill_set={
     "Light_Slash":{2, 1, -4.0, 30},

@@ -1,6 +1,6 @@
-#敵方綁定: 名稱, 種族, 屬性, 行動速度, 四圍大致比例
+# enemy_bind_unchanged: name, race, element, M_SPD(exactly), 4-status(approximately)
 
-Enemy_Data={
+enemy_data={
     "Beast_Alpha":{"name": "野狗",
                    "race": "Beast",
                    "element": "Wind",

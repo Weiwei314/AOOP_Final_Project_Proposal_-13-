@@ -1,4 +1,7 @@
-from Unit import Unit
+import Enemy_data
 
-class Enemy(Unit):
-    def __init__(self, ):
+class Enemy():
+    def __init__(self, enemy_ID):
+        self.data=enemy_data[enemy_ID]
+        self.ID=enemy_ID
+

@@ -1,4 +1,4 @@
-import Enemy_data
+from Enemy_data import enemy_data
 
 class Enemy():
     def __init__(self, enemy_ID):
